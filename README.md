@@ -1,6 +1,8 @@
 # 楓泉等寬 月 · Maple Mono NF GenSen 展示網站
 
-[Maple Mono NF GenSen（楓泉等寬 月）](https://github.com/seraphwu/maple-mono-nf-gensen) 的獨立互動展示網站，部署於 Cloudflare Pages。
+[Maple Mono NF GenSen（楓泉等寬 月）](https://github.com/seraphwu/maple-mono-nf-gensen) 的獨立互動展示網站，部署於 Cloudflare Workers：
+
+🌐 **正式站網址**：[https://maple-mono-nf-gensen.seraphwu.workers.dev/](https://maple-mono-nf-gensen.seraphwu.workers.dev/)
 
 ## 特色內容
 - **Three.js 2:1 活字外框矩陣**：擷取真實 `glyf` 二次貝茲輪廓，支援 DNA 篩選、滑鼠浮起填色與即時 `10°` 斜體錯切。
