@@ -1,0 +1,112 @@
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Thin'), local('MapleMonoNFGenSen-Thin'), url('./MapleMonoNFGenSen-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Thin Italic'), local('MapleMonoNFGenSen-ThinItalic'), url('./MapleMonoNFGenSen-ThinItalic.woff2') format('woff2');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen ExtraLight'), local('MapleMonoNFGenSen-ExtraLight'), url('./MapleMonoNFGenSen-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen ExtraLight Italic'), local('MapleMonoNFGenSen-ExtraLightItalic'), url('./MapleMonoNFGenSen-ExtraLightItalic.woff2') format('woff2');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Light'), local('MapleMonoNFGenSen-Light'), url('./MapleMonoNFGenSen-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Light Italic'), local('MapleMonoNFGenSen-LightItalic'), url('./MapleMonoNFGenSen-LightItalic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Regular'), local('Maple Mono NF GenSen'), local('MapleMonoNFGenSen-Regular'), url('./MapleMonoNFGenSen-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Italic'), local('MapleMonoNFGenSen-Italic'), url('./MapleMonoNFGenSen-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Medium'), local('MapleMonoNFGenSen-Medium'), url('./MapleMonoNFGenSen-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Medium Italic'), local('MapleMonoNFGenSen-MediumItalic'), url('./MapleMonoNFGenSen-MediumItalic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen SemiBold'), local('MapleMonoNFGenSen-SemiBold'), url('./MapleMonoNFGenSen-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen SemiBold Italic'), local('MapleMonoNFGenSen-SemiBoldItalic'), url('./MapleMonoNFGenSen-SemiBoldItalic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Bold'), local('MapleMonoNFGenSen-Bold'), url('./MapleMonoNFGenSen-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen Bold Italic'), local('MapleMonoNFGenSen-BoldItalic'), url('./MapleMonoNFGenSen-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen ExtraBold'), local('MapleMonoNFGenSen-ExtraBold'), url('./MapleMonoNFGenSen-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Maple Mono NF GenSen';
+  src: local('Maple Mono NF GenSen ExtraBold Italic'), local('MapleMonoNFGenSen-ExtraBoldItalic'), url('./MapleMonoNFGenSen-ExtraBoldItalic.woff2') format('woff2');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}

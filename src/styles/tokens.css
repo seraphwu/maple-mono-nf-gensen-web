@@ -1,0 +1,54 @@
+/* Maple Mono NF GenSen — Foundry Blueprint Tokens */
+
+:root {
+  --font-mono: 'Maple Mono NF GenSen', ui-monospace, 'Cascadia Code', monospace;
+  --font-sans: 'Maple Mono NF GenSen', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+
+  /* Dark Mode — 深夜終端機鑄字藍圖 */
+  --bg: #0c0f13;
+  --bg-alt: #11151b;
+  --bg-surface: #161b23;
+  --bg-glass: rgba(12, 15, 19, 0.78);
+  --bg-glass-strong: rgba(16, 20, 27, 0.88);
+  --border: rgba(237, 233, 223, 0.11);
+  --border-strong: rgba(237, 233, 223, 0.24);
+  --ink: #ede9df;
+  --ink-muted: #9ca3af;
+  --ink-faint: #6c7382;
+  --accent: #e05a3a;
+  --accent-hover: #ee6c4c;
+  --accent-ink: #fff8f5;
+  --accent-soft: rgba(224, 90, 58, 0.16);
+  --cyan: #57c7b2;
+  --amber: #e2a84b;
+  --grid-1: rgba(237, 233, 223, 0.16);
+  --grid-2: rgba(87, 199, 178, 0.42);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --container-max: 1200px;
+  --gutter: clamp(1rem, 3vw, 2rem);
+}
+
+[data-theme='light'] {
+  /* Light Mode — 溫潤紙本活字標本 */
+  --bg: #f4f1ea;
+  --bg-alt: #ece8de;
+  --bg-surface: #faf8f3;
+  --bg-glass: rgba(244, 241, 234, 0.82);
+  --bg-glass-strong: rgba(250, 248, 243, 0.92);
+  --border: rgba(20, 24, 30, 0.12);
+  --border-strong: rgba(20, 24, 30, 0.25);
+  --ink: #171a20;
+  --ink-muted: #525965;
+  --ink-faint: #7c8391;
+  --accent: #c74225;
+  --accent-hover: #b2371c;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(199, 66, 37, 0.12);
+  --cyan: #197a6b;
+  --amber: #a86c14;
+  --grid-1: rgba(23, 26, 32, 0.16);
+  --grid-2: rgba(25, 122, 107, 0.44);
+}
