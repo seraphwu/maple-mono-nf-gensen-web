@@ -29,6 +29,32 @@
   --radius-lg: 14px;
   --container-max: 1200px;
   --gutter: clamp(1rem, 3vw, 2rem);
+
+  /* Master UI token mapping (inherits current theme palette) */
+  --font-family-sans: var(--font-sans);
+  --font-family-mono: var(--font-mono);
+  --color-brand: var(--accent);
+  --color-brand-ink: var(--accent-ink);
+  --color-brand-text: var(--accent);
+  --color-surface-base: var(--bg);
+  --color-surface-tray: var(--bg-alt);
+  --color-surface-raised: var(--bg-surface);
+  --color-surface-raised-low: var(--bg-surface);
+  --color-surface-inset: var(--bg);
+  --color-surface-floating: var(--bg-surface);
+  --color-text-strong: var(--ink);
+  --color-text-body: var(--ink);
+  --color-text-muted: var(--ink-muted);
+  --color-text-disabled: var(--ink-faint);
+  --color-line-hair: var(--border);
+  --color-line-contour: var(--border);
+  --color-line-divider: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-line-edge: var(--border);
+  --color-line-raised: var(--border);
+  --color-line-raised-hover: var(--border-strong);
+  --color-focus: var(--accent);
+  --color-focus-halo: var(--accent-soft);
 }
 
 [data-theme='light'] {
@@ -51,4 +77,9 @@
   --amber: #a86c14;
   --grid-1: rgba(23, 26, 32, 0.16);
   --grid-2: rgba(25, 122, 107, 0.44);
+
+  /* Master UI light-mode well contrast overrides */
+  --color-surface-inset: #e8e3d7;
+  --color-surface-inset-hover: #e0dacb;
+  --color-line-well: rgba(20, 24, 30, 0.18);
 }

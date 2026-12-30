@@ -10,6 +10,7 @@
     "extract-fonts": "uv run --with fonttools --with brotli scripts/extract-font-data.py"
   },
   "dependencies": {
+    "@master/ui": "2.6.0",
     "three": "^0.174.0"
   },
   "devDependencies": {

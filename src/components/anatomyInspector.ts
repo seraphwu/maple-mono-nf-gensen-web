@@ -69,7 +69,9 @@ export function createAnatomyInspector(
     for (const w of available) {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = `weight-pill${w === activeWeight ? ' is-active' : ''}`;
+      const active = w === activeWeight;
+      btn.className = `btn btn-xs weight-pill${active ? ' is-active' : ''}`;
+      btn.setAttribute('aria-pressed', String(active));
       btn.textContent = WEIGHT_LABELS[w] ?? w;
       btn.addEventListener('click', () => {
         activeWeight = w;

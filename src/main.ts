@@ -1,3 +1,4 @@
+import '@master/ui/standalone.css';
 import './styles/tokens.css';
 import './styles/main.css';
 import type { ExtractedFontData, GlyphCategory, MatrixGlyph } from './types';
@@ -83,10 +84,10 @@ function initCopyButtons(): void {
         await navigator.clipboard.writeText(text);
         const orig = btn.textContent ?? '複製';
         btn.textContent = '已複製';
-        btn.classList.add('is-copied');
+        btn.classList.add('btn-brand', 'is-copied');
         window.setTimeout(() => {
           btn.textContent = orig;
-          btn.classList.remove('is-copied');
+          btn.classList.remove('btn-brand', 'is-copied');
         }, 1600);
       } catch {
         // Fallback selection
@@ -112,7 +113,9 @@ function initInstallSwitchers(): void {
     pkgBlockEl.textContent = data.blockCmd;
 
     document.querySelectorAll<HTMLButtonElement>('[data-hero-pkg]').forEach((b) => {
-      b.classList.toggle('is-active', b.dataset.heroPkg === os);
+      const active = b.dataset.heroPkg === os;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', String(active));
     });
     document.querySelectorAll<HTMLButtonElement>('[data-install-os]').forEach((t) => {
       const active = t.dataset.installOs === os;
@@ -246,7 +249,9 @@ async function bootstrap(): Promise<void> {
       const filter = (btn.dataset.matrixFilter ?? 'all') as MatrixFilter;
       matrixController?.setFilter(filter);
       document.querySelectorAll<HTMLButtonElement>('[data-matrix-filter]').forEach((b) => {
-        b.classList.toggle('is-active', b === btn);
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
       });
     });
   });
